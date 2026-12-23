@@ -1,0 +1,87 @@
+﻿@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #b6bac5;
+  }
+
+  body {
+    background-color: #b6bac5;
+    color: #262b38;
+    overflow-x: hidden;
+    overflow-y: auto;
+    font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Igloo-inspired frosted slate glass */
+.igloo-panel {
+  background: rgba(226, 230, 238, 0.56);
+  backdrop-filter: blur(20px) saturate(115%);
+  -webkit-backdrop-filter: blur(20px) saturate(115%);
+  border: 1px solid rgba(56, 62, 78, 0.16);
+  box-shadow:
+    0 24px 60px rgba(38, 43, 56, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+.igloo-input {
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(56, 62, 78, 0.18);
+  color: #262b38;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.igloo-input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.8);
+  border-color: #262b38;
+}
+
+.hud-crosshair {
+  position: relative;
+}
+.hud-crosshair::before,
+.hud-crosshair::after {
+  content: "+";
+  position: absolute;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  line-height: 1;
+  color: rgba(56, 62, 78, 0.4);
+  pointer-events: none;
+}
+.hud-crosshair::before { top: 8px; left: 10px; }
+.hud-crosshair::after { bottom: 8px; right: 10px; }
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 2px;
+  background: rgba(56, 62, 78, 0.25);
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11px;
+  height: 16px;
+  border-radius: 1px;
+  background: #262b38;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+input[type="range"]::-webkit-slider-thumb:hover {
+  background: #ff4d00;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(56, 62, 78, 0.28); }

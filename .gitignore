@@ -1,0 +1,34 @@
+﻿# Python & Virtual Environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Heavy AI Models, Engines & Caches (Never push to GitHub)
+models/
+cache/
+engines/
+
+# Generated Audio, References & Local Database
+projects/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.db
+*.sqlite
+*.sqlite3
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
